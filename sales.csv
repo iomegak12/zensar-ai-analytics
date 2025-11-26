@@ -1,0 +1,51 @@
+product_name,category,region,sales,quantity,price,date,customer_age,customer_gender
+Laptop,Electronics,North,1500,15,100,2024-01-15,32,M
+Smartphone,Electronics,South,2000,40,50,2024-01-16,28,F
+Tablet,Electronics,East,1200,24,50,2024-01-17,35,M
+Headphones,Electronics,West,800,80,10,2024-01-18,25,F
+Monitor,Electronics,North,900,15,60,2024-01-19,40,M
+Keyboard,Electronics,South,400,50,8,2024-01-20,30,M
+Mouse,Electronics,East,300,100,3,2024-01-21,27,F
+Webcam,Electronics,West,600,30,20,2024-01-22,33,M
+Desk Chair,Furniture,North,1800,12,150,2024-01-23,45,M
+Standing Desk,Furniture,South,2400,10,240,2024-01-24,38,F
+Office Desk,Furniture,East,1500,8,188,2024-01-25,42,M
+Bookshelf,Furniture,West,900,15,60,2024-01-26,36,F
+Filing Cabinet,Furniture,North,750,10,75,2024-01-27,50,M
+Desk Lamp,Furniture,South,400,40,10,2024-01-28,29,F
+Monitor Stand,Furniture,East,300,30,10,2024-01-29,31,M
+Notebook,Stationery,West,200,200,1,2024-01-30,22,F
+Pen Set,Stationery,North,150,150,1,2024-02-01,24,M
+Planner,Stationery,South,350,50,7,2024-02-02,28,F
+Sticky Notes,Stationery,East,180,180,1,2024-02-03,26,M
+Markers,Stationery,West,240,80,3,2024-02-04,30,F
+Stapler,Stationery,North,160,40,4,2024-02-05,35,M
+Paper Clips,Stationery,South,80,200,0.4,2024-02-06,27,F
+Folders,Stationery,East,200,100,2,2024-02-07,33,M
+Tape,Stationery,West,120,60,2,2024-02-08,29,F
+Calculator,Electronics,North,450,30,15,2024-02-09,41,M
+USB Drive,Electronics,South,600,120,5,2024-02-10,26,F
+Hard Drive,Electronics,East,1200,20,60,2024-02-11,34,M
+Router,Electronics,West,800,16,50,2024-02-12,37,F
+Printer,Electronics,North,1600,10,160,2024-02-13,43,M
+Scanner,Electronics,South,1000,8,125,2024-02-14,39,F
+Coffee Maker,Appliances,East,600,12,50,2024-02-15,31,M
+Water Cooler,Appliances,West,900,6,150,2024-02-16,44,F
+Microwave,Appliances,North,1200,8,150,2024-02-17,36,M
+Mini Fridge,Appliances,South,1500,10,150,2024-02-18,40,F
+Vacuum Cleaner,Appliances,East,1800,6,300,2024-02-19,48,M
+Air Purifier,Appliances,West,1400,7,200,2024-02-20,35,F
+Desk Fan,Appliances,North,300,20,15,2024-02-21,28,M
+Space Heater,Appliances,South,450,15,30,2024-02-22,42,F
+Shredder,Electronics,East,500,10,50,2024-02-23,46,M
+Label Maker,Electronics,West,350,14,25,2024-02-24,32,F
+Whiteboard,Furniture,North,400,8,50,2024-02-25,37,M
+Ergonomic Mouse,Electronics,South,200,40,5,2024-02-26,29,F
+Laptop Stand,Furniture,East,300,30,10,2024-02-27,33,M
+Cable Organizer,Electronics,West,150,100,1.5,2024-02-28,27,F
+Desk Pad,Furniture,North,180,60,3,2024-03-01,31,M
+Phone Stand,Electronics,South,120,80,1.5,2024-03-02,25,F
+Tablet Stand,Electronics,East,160,50,3.2,2024-03-03,28,M
+Wall Clock,Furniture,West,200,25,8,2024-03-04,40,F
+Picture Frame,Furniture,North,150,50,3,2024-03-05,34,M
+Plant Pot,Furniture,South,100,80,1.25,2024-03-06,30,F

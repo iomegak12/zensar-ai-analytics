@@ -1,0 +1,11 @@
+streamlit
+pandas
+python-dotenv
+langchain==0.1.6
+langchain-openai==0.0.5
+langchain-experimental==0.0.50
+lida==0.0.10
+openai
+pillow
+matplotlib
+tabulate
